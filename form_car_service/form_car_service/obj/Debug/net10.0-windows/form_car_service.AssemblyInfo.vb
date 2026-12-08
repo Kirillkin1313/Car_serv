@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("form_car_service"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58e86c9e37ebaded60ddae6525773127d61b1681"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+facc93b7bf6f3ffb4b3bc3172a469fa75b0d81ae"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("form_car_service"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("form_car_service"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _
