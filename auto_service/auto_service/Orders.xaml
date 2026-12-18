@@ -6,9 +6,11 @@
         xmlns:local="clr-namespace:auto_service"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid RowDefinitions ="auto, auto, auto" ColumnDefinitions="*, *, *">
-        <DataGrid Grid.Row="1" Grid.Column="0" d:ItemsSource="{d:SampleData ItemCount=5}" Grid.ColumnSpan="3"/>
+    <Grid RowDefinitions ="150, auto, auto, auto, 100" ColumnDefinitions="*, *, *, *">
+        <DataGrid VerticalAlignment="Top" Grid.Row="1" Grid.Column="0" d:ItemsSource="{d:SampleData ItemCount=5}" Grid.ColumnSpan="4"/>
         <Button Content="Button" Grid.Row="2" Grid.Column="1" />
-
+        <Button Content="Button" Grid.Row="2" Grid.Column="0" />
+        <Button Content="Button" Grid.Row="4" Grid.Column="3" />
+        <Button Content="Button" Grid.Row="4" Grid.Column="2" />
     </Grid>
 </Window>
